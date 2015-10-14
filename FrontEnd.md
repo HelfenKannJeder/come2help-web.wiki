@@ -1,0 +1,1 @@
+This chapter collects information about the front end part.
