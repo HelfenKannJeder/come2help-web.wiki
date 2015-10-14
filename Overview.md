@@ -1,1 +1,1 @@
-The come2help project is splitted into back-end and front-end. This wiki git repo contains the front-web which is basically a web site. Technologies involved are JavaScript with the AngularJS framework and Jasmine/Karma for testing.
+The come2help project is splitted into back-end and front-end. This wiki git repo contains the front-end which is basically a web site. Technologies involved are JavaScript with the AngularJS framework and Jasmine/Karma for testing.
