@@ -1,5 +1,3 @@
-# Running Tests:
-
 For writing automatic tests we can use the Jasmine test framework and the Karma test runner. Additionally we install Protractor in case we want to do end-to-end tests later. Firstly, we need to install NodeJS from 
 > http://www.nodejs.org
 
